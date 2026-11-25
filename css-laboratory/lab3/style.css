@@ -6,18 +6,25 @@ body {
 h1 {
     font-size: 32px;
     text-align: center;
-    color: darkblue;
+    color: #00008b;
 }
 
 section {
     font-size: 22px;
-    color: darkgreen;
+    color: #006400;
 }
 
 p {
     font-size: 16px;
     line-height: 1.6;
 }
-#mainList{
-    l
+
+.mainList{
+    line-height: 1.6;
+}
+a{
+    color:#04544E;
+}
+a:hover{
+    color:#00008b;
 }
